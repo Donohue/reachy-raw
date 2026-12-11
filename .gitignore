@@ -1,0 +1,9 @@
+.env*
+*.swp
+*.swo
+*.mp4
+*.h264
+*.jpg
+*.png
+output/
+*.wav
